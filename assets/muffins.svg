@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480">
+<title>Three illustrated muffins</title><desc>Three simple muffins on a tray, provided as a classroom practice asset.</desc>
+<rect width="720" height="480" fill="#fff6e1"/>
+<rect x="60" y="352" width="600" height="38" rx="12" fill="#48606a"/>
+<g fill="#c98d3e" stroke="#57371e" stroke-width="5">
+<path d="M110 235 L140 350 H230 L260 235 Z"/><path d="M285 235 L315 350 H405 L435 235 Z"/><path d="M460 235 L490 350 H580 L610 235 Z"/>
+</g>
+<g fill="#e5b865" stroke="#57371e" stroke-width="5">
+<path d="M105 238 C85 205 110 175 140 173 C135 126 218 126 223 173 C260 163 280 204 265 238 Z"/>
+<path d="M280 238 C260 205 285 175 315 173 C310 126 393 126 398 173 C435 163 455 204 440 238 Z"/>
+<path d="M455 238 C435 205 460 175 490 173 C485 126 568 126 573 173 C610 163 630 204 615 238 Z"/>
+</g>
+<g fill="#664944"><circle cx="145" cy="200" r="8"/><circle cx="199" cy="183" r="9"/><circle cx="229" cy="215" r="7"/><circle cx="322" cy="205" r="8"/><circle cx="372" cy="180" r="9"/><circle cx="405" cy="213" r="7"/><circle cx="505" cy="203" r="8"/><circle cx="547" cy="181" r="9"/><circle cx="580" cy="218" r="7"/></g>
+</svg>

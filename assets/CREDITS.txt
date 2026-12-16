@@ -1,0 +1,3 @@
+muffins.svg and storefront.svg are original vector illustrations prepared for this teaching package.
+You may use and adapt them in CIS 211 coursework. They depict fictional examples, not real businesses.
+form-demo.js is supplied instructional support code; preserve it unchanged for the Project #2 HTML phase.
