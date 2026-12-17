@@ -3,48 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TODO: Contact | Your business</title>
-  <script src="assets/form-demo.js" defer></script>
+  <meta name="description" content="Check TechFix Studio's fictional opening hours and build a sample repair estimate.">
+  <title>Hours & demo estimate | TechFix Studio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script src="assets/estimate.js" defer></script>
 </head>
 <body>
-  <a href="#main-content">Skip to main content</a>
-  <header>
-    <p>TODO: Your fictional business name</p>
-    <h1>TODO: A meaningful contact page heading</h1>
-  </header>
-  <!-- TODO: Replace each # below with the correct relative HTML filename. -->
-  <nav aria-label="Main navigation">
-    <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="#">Products</a></li>
-      <li><a href="#">About</a></li>
-      <li><a href="#">Contact</a></li>
-    </ul>
-  </nav>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header"><a class="brand" href="index.html" aria-label="TechFix Studio home"><span class="brand-mark">T<span>+</span></span><span>TechFix <b>Studio</b></span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="products.html">Services</a><a href="about.html">Our approach</a><a class="nav-cta active" href="contact.html" aria-current="page">Get an estimate <span aria-hidden="true">↗</span></a></nav></header>
   <main id="main-content">
-    <section>
-      <h2>TODO: Fictional opening hours</h2>
-      <!-- TODO: Add a table with a caption, appropriate th headings,
-           and at least 3 body rows. -->
+    <section class="page-hero wrap"><p class="eyebrow">PLAN YOUR NEXT STEP</p><h1>A clear estimate. <em>No commitment.</em></h1><p class="lede">Choose a device and the work you’re considering. Your sample estimate updates on this page—nothing gets sent, booked, or charged.</p></section>
+    <section class="hours-section wrap">
+      <div class="hours-copy"><p class="eyebrow">FICTIONAL STUDIO HOURS</p><h2>Drop by when <em>it works for you.</em></h2><p>We set these hours with class schedules and working days in mind. Drop-offs after 4:00 PM enter the next business day’s queue.</p><div class="hours-art"><img src="assets/storefront.svg" alt="Illustration of the fictional TechFix neighborhood storefront"><span class="map-pin" aria-hidden="true">+</span><span class="map-label">CAMPUS<br>NEIGHBORHOOD</span></div></div>
+      <div class="hours-table-wrap"><table class="hours-table"><caption>Fictional opening hours</caption><tbody><tr><th scope="row">Monday – Friday</th><td>9:00 AM – 6:30 PM</td></tr><tr><th scope="row">Saturday</th><td>10:00 AM – 4:00 PM</td></tr><tr><th scope="row">Sunday</th><td class="closed">Closed</td></tr></tbody></table><p class="queue-note"><span aria-hidden="true">◷</span> Drop-offs after 4:00 PM enter the next business day’s queue.</p></div>
     </section>
-    <section aria-labelledby="contact-title">
-      <h2 id="contact-title">Practice a customer inquiry</h2>
-      <p id="demo-note">Demo only. Use fictional information. This page does not send messages.</p>
-      <!-- Keep these IDs, the disabled attribute, and the helper script unchanged. -->
-      <form id="contact-demo" aria-describedby="demo-note">
-        <fieldset id="demo-fields" disabled>
-          <legend>Your sample inquiry</legend>
-          <!-- TODO: Inside this fieldset add four required, labeled controls:
-               name (text), email (email), topic (select with blank first option
-               and at least 3 real choices), and message (textarea, minlength 10).
-               Each control needs a unique id and a name attribute.
-               Add a button with type="submit" and the text "Check demo form". -->
-        </fieldset>
-      </form>
-      <p id="demo-status" role="status">Demo only. Use fictional information.</p>
-      <noscript><p>The demo form is unavailable because JavaScript is disabled. No information will be sent.</p></noscript>
+    <section class="estimate-section">
+      <div class="wrap estimate-layout">
+        <div class="estimate-intro"><p class="eyebrow">ESTIMATE CALCULATOR & DEMO REQUEST</p><h2>What does your device <em>need?</em></h2><p>Select what you’re considering and add a note if you like. We’ll show an illustrative cost and turnaround estimate using the sample service prices.</p><div class="demo-notice" id="demo-notice"><span class="notice-symbol">!</span><p><strong>DEMO NOTICE</strong><br>Submitting this form does not book an appointment, send a message, or charge a payment. All confirmations are simulated.</p></div><p class="privacy-note">Please use fictional details only. Nothing you enter is saved or transmitted.</p></div>
+        <div class="estimate-card">
+          <form id="estimate-form" aria-describedby="demo-notice estimate-status">
+            <label class="field-label" for="device-type">01 <span>Device type</span></label>
+            <select id="device-type" name="device" required><option value="" selected disabled>Choose your device</option><option value="laptop">Laptop</option><option value="desktop">Desktop computer</option><option value="phone">Phone</option><option value="tablet">Tablet</option></select>
+            <fieldset class="service-picker"><legend><span>02</span> What should we look at?</legend>
+              <label class="check-option"><input type="checkbox" name="service" value="screen"><span class="check-box" aria-hidden="true"></span><span>Screen Replacement<small>$80–$190 · same day to 24h</small></span><strong>$80–$190</strong></label>
+              <label class="check-option"><input type="checkbox" name="service" value="os"><span class="check-box" aria-hidden="true"></span><span>OS Fresh Install<small>$45 · usually within 24h</small></span><strong>$45</strong></label>
+              <label class="check-option"><input type="checkbox" name="service" value="software"><span class="check-box" aria-hidden="true"></span><span>Software & Drivers<small>$30 · most installs same day</small></span><strong>$30</strong></label>
+              <label class="check-option"><input type="checkbox" name="service" value="upgrade"><span class="check-box" aria-hidden="true"></span><span>SSD/RAM Upgrade<small>$40 labor + parts · compatibility check</small></span><strong>$40 + parts</strong></label>
+              <label class="check-option"><input type="checkbox" name="service" value="virus"><span class="check-box" aria-hidden="true"></span><span>Virus Removal & Tune-Up<small>$55 · malware, startup, dust/thermal</small></span><strong>$55</strong></label>
+            </fieldset>
+            <label class="field-label" for="estimate-notes">03 <span>Anything else? <small>Optional</small></span></label>
+            <textarea id="estimate-notes" name="notes" rows="3" maxlength="240" placeholder="Add a few details for your own demo estimate…"></textarea>
+            <div class="estimate-result" aria-live="polite" aria-atomic="true"><div><span>Sample total</span><strong id="estimate-total">Choose services</strong></div><div><span>Turnaround</span><strong id="estimate-time">—</strong></div><p id="estimate-detail">Parts for SSD/RAM upgrades are quoted separately.</p></div>
+            <button class="button button-dark submit-button" id="preview-request" type="button">Preview demo request <span aria-hidden="true">→</span></button>
+            <p id="estimate-status" class="form-status" role="status">No details are sent or stored.</p>
+            <noscript><p class="form-status">The calculator needs JavaScript. No form data will be sent.</p></noscript>
+          </form>
+        </div>
+      </div>
     </section>
   </main>
-  <footer><p>Fictional student demonstration. No orders or messages are processed.</p></footer>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="brand brand-light" href="index.html"><span class="brand-mark">T<span>+</span></span><span>TechFix <b>Studio</b></span></a><p>Fictional campus-side repair studio. Clear fixes for busy lives.</p><div class="footer-links"><a href="products.html">Services</a><a href="about.html">Our approach</a><a href="contact.html">Estimate & hours</a></div><small>Student demonstration · No real repairs, bookings, messages, or payments.</small></div></footer>
 </body>
 </html>

@@ -3,34 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TODO: Products | Your business</title>
+  <meta name="description" content="Explore TechFix Studio's transparent sample pricing for common laptop and computer repairs.">
+  <title>Services & sample prices | TechFix Studio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
-  <a href="#main-content">Skip to main content</a>
-  <header>
-    <p>TODO: Your fictional business name</p>
-    <h1>TODO: A meaningful products or services page heading</h1>
-  </header>
-  <!-- TODO: Replace each # below with the correct relative HTML filename. -->
-  <nav aria-label="Main navigation">
-    <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="#">Products</a></li>
-      <li><a href="#">About</a></li>
-      <li><a href="#">Contact</a></li>
-    </ul>
-  </nav>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header"><a class="brand" href="index.html" aria-label="TechFix Studio home"><span class="brand-mark">T<span>+</span></span><span>TechFix <b>Studio</b></span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a class="active" href="products.html" aria-current="page">Services</a><a href="about.html">Our approach</a><a class="nav-cta" href="contact.html">Get an estimate <span aria-hidden="true">↗</span></a></nav></header>
   <main id="main-content">
-    <!-- TODO: Add at least four named products or services with meaningful
-         details. Label sample prices as fictional. Use clear headings and
-         lists or other suitable semantic HTML. Do not build a real checkout. -->
-    <section>
-      <h2>TODO: Our products or services</h2>
-      <p>TODO: Explain the choices available to your intended audience.</p>
+    <section class="page-hero wrap"><p class="eyebrow">CLEAR PRICES. USEFUL DETAILS.</p><h1>Small fixes, <em>clearly priced.</em></h1><p class="lede">These are fictional sample prices to help you plan. We confirm the exact job and any parts cost with you before work begins—never a surprise diagnostic fee.</p></section>
+    <section class="service-list wrap" aria-label="Repair services and fictional sample prices">
+      <article class="service-card">
+        <div class="service-number">01</div><div class="service-content"><div class="service-title"><h2>Screen Replacement</h2><span class="service-price">$80–$190</span></div><p>Replace a cracked, flickering, or unresponsive laptop screen with a compatible panel.</p><ul><li>Dead-pixel and hinge alignment check included</li><li>Same day to 24 hours for most models</li><li>Final price depends on screen and parts availability</li></ul></div><figure class="service-image"><img src="assets/screen-repair.svg" alt="Close-up illustration of a technician aligning a laptop screen bezel"></figure>
+      </article>
+      <article class="service-card">
+        <div class="service-number">02</div><div class="service-content"><div class="service-title"><h2>OS Re-initialization & Fresh Install</h2><span class="service-price">$45</span></div><p>A clean Windows, macOS, or Linux installation to get a sluggish or unstable system running fresh.</p><ul><li>Drivers and current patches included</li><li>Includes a clear backup reminder before any drive is wiped</li><li>Usually ready within 24 hours</li></ul></div><figure class="service-image"><img src="assets/software-setup.svg" alt="Laptop showing a clean desktop and a simple operating system setup checklist"></figure>
+      </article>
+      <article class="service-card">
+        <div class="service-number">03</div><div class="service-content"><div class="service-title"><h2>Software & Driver Installation</h2><span class="service-price">$30</span></div><p>Get your everyday essentials or specialist setup installed and working together.</p><ul><li>Productivity tools, developer environments, and antivirus</li><li>Configured without bundled bloatware</li><li>Most installs are completed same day</li></ul></div><figure class="service-image"><img src="assets/software-setup.svg" alt="Laptop displaying a tidy software setup checklist"></figure>
+      </article>
+      <article class="service-card">
+        <div class="service-number">04</div><div class="service-content"><div class="service-title"><h2>SSD/RAM Upgrade</h2><span class="service-price">$40 <small>labor + parts</small></span></div><p>Give a slow machine more room or memory—only when an upgrade is compatible and worthwhile.</p><ul><li>Compatibility check included before parts are ordered</li><li>Parts quoted separately and approved by you</li><li>Labor sample price: $40; parts are additional</li></ul></div><figure class="service-image"><img src="assets/motherboard.svg" alt="Open laptop motherboard with the RAM and SSD slots highlighted"></figure>
+      </article>
+      <article class="service-card">
+        <div class="service-number">05</div><div class="service-content"><div class="service-title"><h2>Virus Removal & System Tune-Up</h2><span class="service-price">$55</span></div><p>Get rid of unwanted software and tackle the little things slowing your computer down.</p><ul><li>Malware scan and startup cleanup</li><li>Dust and thermal check included</li><li>We explain anything that needs extra attention first</li></ul></div><figure class="service-image service-image-icon"><span aria-hidden="true">⌁</span><figcaption>Clean scan<br>Clear results</figcaption></figure>
+      </article>
     </section>
-    <!-- Later: add space for two useful student-written JavaScript features
-         after the JavaScript lessons. Do not count the supplied form helper. -->
+    <section class="fine-print"><div class="wrap fine-print-inner"><span class="fine-icon">i</span><p><strong>Good to know:</strong> Prices are fictional examples, not a quote or offer to sell. Parts are charged separately unless noted. You approve the exact work and total before we begin.</p><a href="contact.html">Estimate a repair ↗</a></div></section>
   </main>
-  <footer><p>Fictional student demonstration. No orders or messages are processed.</p></footer>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="brand brand-light" href="index.html"><span class="brand-mark">T<span>+</span></span><span>TechFix <b>Studio</b></span></a><p>Fictional campus-side repair studio. Clear fixes for busy lives.</p><div class="footer-links"><a href="products.html">Services</a><a href="about.html">Our approach</a><a href="contact.html">Estimate & hours</a></div><small>Student demonstration · No real repairs, bookings, messages, or payments.</small></div></footer>
 </body>
 </html>
