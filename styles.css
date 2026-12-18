@@ -276,3 +276,12 @@ h1 em, h2 em { color: var(--green); font-family: var(--serif); font-weight: 400;
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+.controls { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: end; padding-bottom: 24px; }
+.control-group { display: flex; flex-direction: column; gap: 6px; min-width: 220px; flex: 1; }
+.control-group label { font-size: 12px; font-weight: 600; color: var(--ink); }
+.control-group input,
+.control-group select { padding: 10px 12px; border: 1px solid #d8e0d6; border-radius: 3px; background: #fff; color: var(--ink); font-size: 14px; }
+.results-count { margin: 0; font-size: 12px; color: var(--muted); padding-bottom: 10px; }
+.no-results { padding: 20px; border: 1px solid var(--line); background: #fbfcf7; color: var(--muted); font-size: 14px; }
+[hidden] { display: none !important; }
